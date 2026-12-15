@@ -19,37 +19,38 @@ interface Exercise {
 }
 
 const API_URL = "https://fitlife-backend-4xu9.onrender.com/api/workouts";
+const IMAGE_BASE =
+    "https://raw.githubusercontent.com/MarvinNazari/exercise-images/main/images";
 
 const exerciseImages: Record<string, string> = {
-    "Bodyweight Squats": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
-    "Sumo Squats": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600",
-    "Glute Bridges": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
-    "Knee Push-ups": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=600",
-    "Wall Push-ups": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=600",
-    "Dumbbell Rows": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600",
-    "Shoulder Press": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600",
-    "Bicep Curls": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600",
-    "Plank Hold": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
-    "Reverse Lunges": "https://www.gofitnessplan.com/images/exercises/mixed/backward-lunges.jpg",
-    "Hip Thrusts": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
-    "Bird Dog": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
-    "Step-ups": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
-    "Calf Raises": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600",
-    "Dead Bug": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
-    "Brisk Walking": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=600",
-    "Marching in Place": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
-    "Standing Knee Raises": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
-    "Step Touches": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
-    "Low-impact Jumping Jacks": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
-    "Mountain Climbers": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
-    "Standing Side Leg Raises": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
-    "Standing Calf Raises": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600",
-    "Glute Kickbacks": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
-    "Donkey Kicks": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
-    "Bicycle Crunches": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
-    "Side Lunges": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600"
+    "Bodyweight Squats": `${IMAGE_BASE}/bodyweight-squat/start.webp`,
+    "Sumo Squats": `${IMAGE_BASE}/sumo-squat/start.webp`,
+    "Glute Bridges": `${IMAGE_BASE}/glute-bridge/start.webp`,
+    "Knee Push-ups": `${IMAGE_BASE}/knee-push-up/start.webp`,
+    "Wall Push-ups": `${IMAGE_BASE}/wall-push-up/start.webp`,
+    "Dumbbell Rows": `${IMAGE_BASE}/dumbbell-row/start.webp`,
+    "Shoulder Press": `${IMAGE_BASE}/dumbbell-shoulder-press/start.webp`,
+    "Bicep Curls": `${IMAGE_BASE}/biceps-curl/start.webp`,
+    "Plank Hold": `${IMAGE_BASE}/plank/hold.webp`,
+    "Reverse Lunges": `${IMAGE_BASE}/reverse-lunge/start.webp`,
+    "Hip Thrusts": `${IMAGE_BASE}/hip-thrusts/start.webp`,
+    "Bird Dog": `${IMAGE_BASE}/bird-dog/start.webp`,
+    "Step-ups": `${IMAGE_BASE}/lateral-step-up/start.webp`,
+    "Calf Raises": `${IMAGE_BASE}/calf-raise/start.webp`,
+    "Standing Calf Raises": `${IMAGE_BASE}/seated-calf-raise/start.webp`,
+    "Dead Bug": `${IMAGE_BASE}/dead-bug/start.webp`,
+    "Brisk Walking": `${IMAGE_BASE}/marching-in-place/start.webp`,
+    "Marching in Place": `${IMAGE_BASE}/standing-knee-drive/start.webp`,
+    "Standing Knee Raises": `${IMAGE_BASE}/standing-knee-drive/end.webp`,
+    "Step Touches": `${IMAGE_BASE}/band-lateral-walk/start.webp`,
+    "Low-impact Jumping Jacks": `${IMAGE_BASE}/step-jack/start.webp`,
+    "Mountain Climbers": `${IMAGE_BASE}/mountain-climbers/start.webp`,
+    "Standing Side Leg Raises": `${IMAGE_BASE}/side-lying-leg-raise/start.webp`,
+    "Glute Kickbacks": `${IMAGE_BASE}/cable-kickback/start.webp`,
+    "Donkey Kicks": `${IMAGE_BASE}/donkey-kicks/start.webp`,
+    "Bicycle Crunches": `${IMAGE_BASE}/bicycle-crunch/start.webp`,
+    "Side Lunges": `${IMAGE_BASE}/lateral-lunge/start.webp`
 };
-
 const exerciseInstructions: Record<string, string[]> = {
     "Bodyweight Squats": [
         "Stand with your feet about shoulder-width apart.",
@@ -310,7 +311,6 @@ function WorkoutTracker({
     const dayIndex = (new Date().getDate() - 1) % availablePlans.length;
     const dailyPlan = availablePlans[dayIndex];
 
-    // Load only today's planned workouts and remove duplicates.
     useEffect(() => {
         let cancelled = false;
 
@@ -333,7 +333,6 @@ function WorkoutTracker({
                     data.map(workout => workout.workoutName)
                 );
 
-                // Create exercises that are missing from today's records.
                 for (const exercise of dailyPlan) {
                     if (!existingNames.has(exercise.workoutName)) {
                         const saved = await fetch(API_URL, {
@@ -377,8 +376,6 @@ function WorkoutTracker({
                     planNames.has(workout.workoutName)
                 );
 
-                // Keep one record per exercise.
-                // Prefer a completed record if duplicates exist.
                 const uniqueWorkouts = new Map<string, Workout>();
 
                 todayPlanWorkouts.forEach(workout => {
@@ -414,7 +411,6 @@ function WorkoutTracker({
         };
     }, [goal, experience]);
 
-    // Calculate duration using unique completed exercises only.
     useEffect(() => {
         const total = workouts
             .filter(workout => workout.completed)
@@ -552,14 +548,16 @@ function WorkoutTracker({
                             <div className="flex flex-col gap-4 p-4 md:flex-row md:items-start md:p-5">
 
                                 {/* Image */}
+
                                 <div className="relative shrink-0">
                                     <img
-                                        src={
-                                            exerciseImages[exercise.workoutName] ||
-                                            "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600"
-                                        }
+                                        src={exerciseImages[exercise.workoutName]}
                                         alt={exercise.workoutName}
-                                        className="h-44 w-full rounded-xl border border-[#454650] object-cover md:w-48"
+                                        loading="lazy"
+                                        onError={(event) => {
+                                            event.currentTarget.style.display = "none";
+                                        }}
+                                        className="h-44 w-full rounded-xl border border-[#454650] object-contain bg-[#191a1f] md:w-48"
                                     />
 
                                     <span className="absolute left-3 top-3 rounded-lg bg-black/75 px-3 py-1 text-xs font-semibold text-white">
