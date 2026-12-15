@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import {
     Activity, CalendarDays, Clock, Flame, TrendingUp,
-    Trophy, Droplets, Utensils, Dumbbell, Weight,
+    Trophy, Droplets, Utensils, Dumbbell,
     Ruler, RefreshCw, CheckCircle2, Target
 } from "lucide-react";
 

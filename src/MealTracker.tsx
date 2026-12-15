@@ -1,5 +1,5 @@
 
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 
 interface Meal {
     id: number;
@@ -14,17 +14,6 @@ interface MealTrackerProps {
     goal: string;
     onCaloriesChange: (calories: number) => void;
 }
-
-const mealImages: Record<string, string> = {
-    Breakfast:
-        "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=600",
-    Lunch:
-        "https://images.unsplash.com/photo-1547592180-85f173990554?w=600",
-    Snacks:
-        "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600",
-    Dinner:
-        "https://images.unsplash.com/photo-1547592180-85f173990554?w=600",
-};
 
 const foodImages = [
     "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600",
@@ -136,8 +125,6 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
                                     key={meal.id}
                                     className="flex items-center gap-3 rounded-xl border border-[#393a43] bg-[#292a32] p-3"
                                 >
-
-
                                     <div className="min-w-0 flex-1">
                                         <p className="text-xs font-semibold uppercase tracking-wide text-red-400">
                                             {meal.mealType}
