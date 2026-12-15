@@ -39,9 +39,7 @@ import FitnessChallenge from "./FitnessChallenge";
 import FitnessReports from "./FitnessReports";
 import FitnessHistory from "./FitnessHistory";
 import SmartFitnessCoach from "./SmartFitnessCoach";
-
-const API = "http://localhost:8080";
-
+const API = import.meta.env.VITE_API_URL;
 function getTodayKey() {
   const today = new Date();
   const year = today.getFullYear();
@@ -619,8 +617,8 @@ function App() {
                         key={item.name}
                         onClick={() => openPage(item.name)}
                         className={`group flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left text-[13px] font-semibold transition ${selected
-                            ? "bg-violet-600 text-white shadow-lg shadow-red-950/30"
-                            : "text-slate-400 hover:bg-[#25262d] hover:text-white"
+                          ? "bg-violet-600 text-white shadow-lg shadow-red-950/30"
+                          : "text-slate-400 hover:bg-[#25262d] hover:text-white"
                           }`}
                       >
                         <Icon
@@ -659,8 +657,8 @@ function App() {
           <button
             onClick={() => openPage("Settings")}
             className={`mt-6 flex w-full items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold transition ${activePage === "Settings"
-                ? "bg-violet-600 text-white"
-                : "text-slate-500 hover:bg-[#25262d] hover:text-white"
+              ? "bg-violet-600 text-white"
+              : "text-slate-500 hover:bg-[#25262d] hover:text-white"
               }`}
           >
             <Settings size={18} />
