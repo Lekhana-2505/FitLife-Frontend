@@ -47,7 +47,7 @@ const exerciseImages: Record<string, string> = {
     "Glute Kickbacks": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
     "Donkey Kicks": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
     "Bicycle Crunches": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
-    "Side Lunges": "https://images.unsplash.com/photo-1434608519344-49d77a699ded?w=600"
+    "Side Lunges": "https://commons.wikimedia.org/wiki/Special:FilePath/Close_up_of_a_woman_doing_pulling_exercise_in_lunging_position.jpg?width=600"
 };
 
 const exerciseInstructions: Record<string, string[]> = {
