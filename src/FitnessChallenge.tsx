@@ -9,7 +9,7 @@ type ChallengeDay = {
     recordDate: string;
 };
 
-const API = "http://localhost:8080/api/challenge";
+const API = "https://fitlife-backend-4xu9.onrender.com/api/challenge";
 
 function getLocalDate() {
     const date = new Date();

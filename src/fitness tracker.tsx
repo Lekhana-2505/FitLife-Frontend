@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:8080/api/water";
+const API_URL = "https://fitlife-backend-4xu9.onrender.com/api/water";
 
 interface WaterData {
     glasses: number;

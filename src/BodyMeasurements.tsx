@@ -11,7 +11,7 @@ type Measurement = {
     recordDate: string;
 };
 
-const API = "http://localhost:8080/api/measurements";
+const API = "https://fitlife-backend-4xu9.onrender.com/api/measurements";
 
 const fields = [
     { name: "waist", label: "Waist", icon: "◉" },

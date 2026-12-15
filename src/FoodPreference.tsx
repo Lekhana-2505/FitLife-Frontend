@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:8080/api/profile";
+const API_URL = "https://fitlife-backend-4xu9.onrender.com/api/profile";
 
 function FoodPreference() {
     const [preference, setPreference] = useState("Vegetarian");

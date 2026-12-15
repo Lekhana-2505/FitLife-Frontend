@@ -35,7 +35,7 @@ function WeeklyWorkoutProgress() {
         async function loadWeeklyWorkouts() {
             try {
                 const response = await fetch(
-                    "http://localhost:8080/api/workouts/weekly",
+                    "https://fitlife-backend-4xu9.onrender.com/api/workouts/weekly",
                     {
                         credentials: "include",
                     }

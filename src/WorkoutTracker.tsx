@@ -18,7 +18,7 @@ interface Exercise {
     tip: string;
 }
 
-const API_URL = "http://localhost:8080/api/workouts";
+const API_URL = "https://fitlife-backend-4xu9.onrender.com/api/workouts";
 
 const exerciseImages: Record<string, string> = {
     "Bodyweight Squats": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",

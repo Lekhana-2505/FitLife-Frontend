@@ -6,7 +6,7 @@ import {
     Ruler, RefreshCw, CheckCircle2, Target
 } from "lucide-react";
 
-const API = "http://localhost:8080";
+const API = "https://fitlife-backend-4xu9.onrender.com";
 
 type Workout = {
     id: number;

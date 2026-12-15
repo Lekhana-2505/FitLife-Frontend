@@ -12,7 +12,7 @@ import {
     Clock,
 } from "lucide-react";
 
-const API = "http://localhost:8080";
+const API = "https://fitlife-backend-4xu9.onrender.com";
 
 type Meal = {
     id: number;

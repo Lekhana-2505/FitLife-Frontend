@@ -16,7 +16,7 @@ type WeightRecord = {
     recordDate: string;
 };
 
-const API = "http://localhost:8080/api/weight";
+const API = "https://fitlife-backend-4xu9.onrender.com/api/weight";
 
 function getLocalDate() {
     const today = new Date();

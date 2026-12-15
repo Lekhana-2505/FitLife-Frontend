@@ -34,7 +34,7 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
                 setError("");
 
                 const response = await fetch(
-                    "http://localhost:8080/api/meals",
+                    "https://fitlife-backend-4xu9.onrender.com/api/meals",
                     { credentials: "include" }
                 );
 
