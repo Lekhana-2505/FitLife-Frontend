@@ -71,7 +71,6 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
     return (
         <div className="w-full rounded-2xl border border-[#34353d] bg-[#202127] p-5 text-white shadow-xl">
 
-            {/* Header */}
             <div className="mb-6">
                 <h2 className="text-2xl font-bold text-white">
                     🍎 Daily Meals
@@ -81,7 +80,6 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
                 </p>
             </div>
 
-            {/* Nutrition Summary */}
             <div className="mb-6 grid grid-cols-2 gap-4">
                 <div className="rounded-xl border border-orange-500/20 bg-[#302820] p-4">
                     <p className="text-sm text-orange-300">
@@ -113,7 +111,6 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
             ) : (
                 <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
 
-                    {/* Meal List */}
                     <div>
                         <h3 className="mb-4 text-lg font-semibold">
                             Today's Meal Plan
@@ -148,7 +145,6 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
                             )}
                         </div>
 
-                        {/* Daily Nutrition Goals */}
                         <div className="mt-5 rounded-xl border border-red-900/40 bg-gradient-to-br from-[#292026] to-[#191a1f] p-4">
                             <h3 className="text-lg font-bold text-red-400">
                                 🥗 Daily Nutrition Goals
@@ -161,9 +157,7 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
                             <div className="mt-4 grid grid-cols-2 gap-3">
                                 <div className="rounded-lg bg-[#343039] p-3">
                                     <p className="text-2xl">🥚</p>
-                                    <p className="mt-1 text-sm font-semibold">
-                                        Protein
-                                    </p>
+                                    <p className="mt-1 text-sm font-semibold">Protein</p>
                                     <p className="text-xs text-gray-400">
                                         Include protein-rich foods.
                                     </p>
@@ -171,9 +165,7 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
 
                                 <div className="rounded-lg bg-[#343039] p-3">
                                     <p className="text-2xl">🥦</p>
-                                    <p className="mt-1 text-sm font-semibold">
-                                        Vegetables
-                                    </p>
+                                    <p className="mt-1 text-sm font-semibold">Vegetables</p>
                                     <p className="text-xs text-gray-400">
                                         Add colorful vegetables.
                                     </p>
@@ -181,9 +173,7 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
 
                                 <div className="rounded-lg bg-[#343039] p-3">
                                     <p className="text-2xl">🍎</p>
-                                    <p className="mt-1 text-sm font-semibold">
-                                        Fruits
-                                    </p>
+                                    <p className="mt-1 text-sm font-semibold">Fruits</p>
                                     <p className="text-xs text-gray-400">
                                         Enjoy seasonal fruits.
                                     </p>
@@ -191,9 +181,7 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
 
                                 <div className="rounded-lg bg-[#343039] p-3">
                                     <p className="text-2xl">💧</p>
-                                    <p className="mt-1 text-sm font-semibold">
-                                        Hydration
-                                    </p>
+                                    <p className="mt-1 text-sm font-semibold">Hydration</p>
                                     <p className="text-xs text-gray-400">
                                         Drink water regularly.
                                     </p>
@@ -208,7 +196,6 @@ function MealTracker({ goal, onCaloriesChange }: MealTrackerProps) {
                         </div>
                     </div>
 
-                    {/* Food Inspiration Gallery */}
                     <div>
                         <h3 className="mb-4 text-lg font-semibold">
                             ✨ Healthy Food Inspiration
